@@ -1,0 +1,45 @@
+{
+  "name": "ai-workflow-evaluator",
+  "version": "1.0.0",
+  "description": "Evaluates AI-assisted coding workflow quality from session transcripts",
+  "main": "dist/cli/index.js",
+  "bin": {
+    "ai-eval": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli/index.js",
+    "dev": "ts-node src/cli/index.ts",
+    "lint": "eslint src --ext .ts",
+    "test": "jest --config jest.config.js",
+    "clean": "rimraf dist"
+  },
+  "keywords": [
+    "ai",
+    "workflow",
+    "evaluator",
+    "transcript",
+    "analysis"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.11.0",
+    "@typescript-eslint/eslint-plugin": "^8.58.1",
+    "@typescript-eslint/parser": "^8.58.1",
+    "eslint": "^9.39.4",
+    "jest": "^30.3.0",
+    "rimraf": "^5.0.5",
+    "ts-jest": "^29.4.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.1",
+    "openai": "^4.28.0",
+    "ora": "^5.4.1"
+  }
+}
